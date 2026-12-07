@@ -108,5 +108,13 @@
     "lint": "eslint 'src/**/*.{js,jsx,ts,tsx}'",
     "start": "preact watch",
     "test": "preact build --no-sw && npm run cy:run:chrome && npm run cy:run:firefox"
+  },
+  "overrides": {
+    "selfsigned": {
+      "node-forge": "1.4.1"
+    },
+    "sockjs": {
+      "websocket-driver": "0.8.0"
+    }
   }
 }
