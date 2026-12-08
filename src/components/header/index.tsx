@@ -2,7 +2,7 @@ import { Fragment, FunctionalComponent, h } from "preact";
 import { useCallback, useEffect } from "preact/hooks";
 import Icon from "../icon";
 import { useHasMounted } from "../prerender";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 const Header: FunctionalComponent = () => {
   const onClick = useOnClick();

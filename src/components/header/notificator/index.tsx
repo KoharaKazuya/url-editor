@@ -1,7 +1,7 @@
 import { FunctionalComponent, h } from "preact";
 import { useEffect, useState } from "preact/hooks";
 import { useHasMounted } from "../../prerender";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 const Notificator: FunctionalComponent = () => {
   const message = useMessage();

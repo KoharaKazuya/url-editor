@@ -1,5 +1,5 @@
 import { FunctionalComponent, h, JSX } from "preact";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 type Props = {
   header: JSX.Element;

@@ -1,7 +1,7 @@
 // refer to <https://github.com/lovasoa/react-contenteditable>
 
 import { FunctionalComponent, h } from "preact";
-import { Ref, useCallback, useLayoutEffect, useRef } from "preact/hooks";
+import { useCallback, useLayoutEffect, useRef } from "preact/hooks";
 import { getCaretPosition, setCaretPosition } from "./caret-tools";
 
 type Props = {
@@ -50,7 +50,7 @@ const ContentEditable: FunctionalComponent<Props> = ({
 export default ContentEditable;
 
 function useEmitChange(
-  elementRef: Ref<HTMLDivElement | null>,
+  elementRef: { current: HTMLDivElement | null },
   onChange: ((text: string) => void) | undefined
 ) {
   return useCallback(() => {
@@ -74,7 +74,7 @@ function useOnInput(emitChange: () => void) {
   );
 }
 
-function useHtmlSync(elementRef: Ref<HTMLDivElement | null>, html: string) {
+function useHtmlSync(elementRef: { current: HTMLDivElement | null }, html: string) {
   useLayoutEffect(
     () => {
       const element = elementRef.current;

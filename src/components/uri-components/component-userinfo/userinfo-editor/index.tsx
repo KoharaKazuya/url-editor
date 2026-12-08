@@ -1,7 +1,7 @@
 import { Fragment, FunctionalComponent, h } from "preact";
 import { useCallback } from "preact/hooks";
 import InputText from "../../input-text";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 type Props = {
   value: string;

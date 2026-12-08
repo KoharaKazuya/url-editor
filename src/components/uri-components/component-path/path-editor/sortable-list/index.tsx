@@ -1,7 +1,7 @@
 import { FunctionalComponent, h, toChildArray } from "preact";
 import { useCallback } from "preact/hooks";
 import Icon from "../../../../icon";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 type Props = {
   onSort?: (index: number, move: number) => void;

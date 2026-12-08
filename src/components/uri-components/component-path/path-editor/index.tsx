@@ -4,7 +4,7 @@ import ActionButton from "../../../action-button";
 import InputCheckbox from "../../input-checkbox";
 import InputText from "../../input-text";
 import SortableList from "./sortable-list";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 type Props = {
   value: string | undefined;

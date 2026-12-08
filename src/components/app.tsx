@@ -6,12 +6,6 @@ import Layout from "./layout";
 import UriComponents from "./uri-components";
 import UriInputBox from "./uri-input-box";
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-if ((module as any).hot) {
-  // tslint:disable-next-line:no-var-requires
-  require("preact/debug");
-}
-
 const App: FunctionalComponent = () => {
   return (
     <div id="app">

@@ -3,7 +3,7 @@ import { FunctionalComponent, h } from "preact";
 import { useCallback, useState } from "preact/hooks";
 import ActionButton from "../../action-button";
 import CopyNotificator from "../../copy-notificator";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 const componentKeys = [
   "scheme",
@@ -67,7 +67,7 @@ const Component: FunctionalComponent<Props> = ({ type, value, children }) => {
 
 export default Component;
 
-const initialHash = location.hash;
+const initialHash = typeof location === "undefined" ? "" : location.hash;
 
 function useExpansion(type: string) {
   const [expansion, setExpansion] = useState(`#${type}` === initialHash);
