@@ -9,7 +9,7 @@ import CopyNotificator from "../copy-notificator";
 import HighlightedUri from "../highlighted-uri";
 import Icon from "../icon";
 import { useHasMounted } from "../prerender";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 const UriInputBox: FunctionalComponent = () => {
   const { raw: uri, parsed, setRaw: setUri } = useUriContext();

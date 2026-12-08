@@ -1,6 +1,6 @@
 import { Fragment, FunctionalComponent, h, JSX } from "preact";
 import { URIComponents } from "uri-js";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 const componentKeys = [
   "scheme",

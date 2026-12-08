@@ -1,6 +1,6 @@
 import { FunctionalComponent, h, JSX } from "preact";
 import { useCallback } from "preact/hooks";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 type Props = {
   label: string;

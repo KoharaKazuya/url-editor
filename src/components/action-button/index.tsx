@@ -1,6 +1,6 @@
 import { FunctionalComponent, h, JSX } from "preact";
 import Icon from "../icon";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 type Props = {
   label: string;

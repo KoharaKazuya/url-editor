@@ -1,6 +1,6 @@
 import { FunctionalComponent, h } from "preact";
 import Icon from "../icon";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 const Footer: FunctionalComponent = () => (
   <footer class={style.footer}>

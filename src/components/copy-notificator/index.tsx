@@ -1,6 +1,6 @@
 import { FunctionalComponent, h } from "preact";
 import NotificationTooltip from "../notification-tooltip";
-import * as style from "./style.css";
+import style from "./style.module.css";
 
 const CopyNotificator: FunctionalComponent = () => (
   <NotificationTooltip class={style.tooltip}>copied!</NotificationTooltip>

@@ -4,7 +4,8 @@ frontend:
   phases:
     preBuild:
       commands:
-        - npm ci
+        - nvm use 22
+        - CYPRESS_INSTALL_BINARY=0 npm ci
     build:
       commands:
         - npm run build

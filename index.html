@@ -9,7 +9,8 @@
     />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/assets/icons/link-32x32.svg" />
-    <% preact.headEnd %>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#66c" />
     <script
       async
       src="https://cdn.jsdelivr.net/npm/pwacompat@2.0.10/pwacompat.min.js"
@@ -18,6 +19,7 @@
     ></script>
   </head>
   <body>
-    <% preact.bodyEnd %>
+    <div id="root"><!-- prerender --></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
